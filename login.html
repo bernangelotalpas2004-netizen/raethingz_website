@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login — Raethingz Handicrafts</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body style="display:flex; flex-direction:column; min-height:100vh;">
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="navbar-brand">
+        <div class="navbar-logo"> <img src="assets/raethingz_logo.jpg"> </div>
+        <div>
+          <div class="navbar-brand-name">Raethingz</div>
+          <div class="navbar-brand-tagline">Handicrafts</div>
+        </div>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="customization.html">Customization</a></li>
+        <li><a href="login.html" class="active">Login</a></li>
+      </ul>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <div class="mobile-nav" id="mobile-nav">
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="customization.html">Customization</a>
+      <a href="login.html">Login</a>
+    </div>
+  </nav>
+
+  <!-- ===== LOGIN SECTION ===== -->
+  <section class="login-section">
+    <div class="login-card">
+
+      <!-- Logo -->
+      <div class="login-logo">
+        <div class="login-logo-icon"><img src="assets/raethingz_logo.jpg"></div>
+        <h2>Welcome Back</h2>
+        <p>Sign in to your Raethingz account</p>
+      </div>
+
+      <!-- Login Form -->
+      <form id="login-form" novalidate>
+
+        <div class="form-group">
+          <label for="login-email">Email Address *</label>
+          <input
+            type="email"
+            id="login-email"
+            placeholder="you@example.com"
+            autocomplete="email"
+          />
+          <span class="form-error">Please enter a valid email address.</span>
+        </div>
+
+        <div class="form-group">
+          <label for="login-password">Password *</label>
+          <div class="password-wrapper">
+            <input
+              type="password"
+              id="login-password"
+              placeholder="Enter your password"
+              autocomplete="current-password"
+            />
+            <button type="button" class="toggle-password" id="toggle-password" title="Show/hide password">
+              👁
+            </button>
+          </div>
+          <span class="form-error">Password must be at least 6 characters.</span>
+        </div>
+
+        <div style="display:flex; justify-content:flex-end; margin-bottom:20px;">
+          <a href="#" style="font-size:0.85rem; color:var(--primary-color); font-weight:500;">
+            Forgot password?
+          </a>
+        </div>
+
+        <button type="submit" class="form-submit-btn">Login →</button>
+
+      </form>
+
+      <div class="login-divider">or</div>
+
+      <p class="login-footer-text">
+        Don't have an account? <a href="#">Create one free</a>
+      </p>
+
+      <p class="login-footer-text" style="margin-top:8px;">
+        <a href="index.html" style="color:var(--text-muted);">← Back to Home</a>
+      </p>
+
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-brand-name">Raethingz Handicrafts</div>
+          <p>Handmade with love and local Filipino materials. Supporting artisans and sustainable crafts since 2023.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="customization.html">Customization</a></li>
+            <li><a href="login.html">Login</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact Us</h4>
+          <div class="footer-contact-item">📧 Raethingz Handicrafts</div>
+          <div class="footer-contact-item">📱 0975-013-7786</div>
+          <div class="footer-contact-item">📍 Valenzuela City, Philippines</div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2023 Raethingz Handicrafts. All rights reserved.</p>
+        <span class="footer-badge">Handmade with ❤️</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

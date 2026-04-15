@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Raethingz Handicrafts — Handmade with Love</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="navbar-brand">
+        <div class="navbar-logo"><img src="assets/raethingz_logo.jpg"></div>
+        <div>
+          <div class="navbar-brand-name">Raethingz</div>
+          <div class="navbar-brand-tagline">Handicrafts</div>
+        </div>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="customization.html">Customization</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li>
+          <a href="#" class="nav-cart-btn btn" id="open-cart-btn">
+            🛒 Cart <span class="cart-count" style="display:none;">0</span>
+          </a>
+        </li>
+      </ul>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <!-- Mobile Nav -->
+    <div class="mobile-nav" id="mobile-nav">
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="customization.html">Customization</a>
+      <a href="login.html">Login</a>
+      <a href="#" class="nav-cart-btn" id="open-cart-btn-mobile">
+        🛒 Cart <span class="cart-count" style="display:none;">0</span>
+      </a>
+    </div>
+  </nav>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-badge">✨ Handmade in the Philippines</div>
+        <h1 class="hero-title">
+          Crafted with <span>Heart</span>,<br/>Made for You
+        </h1>
+        <p class="hero-tagline">
+          Discover unique, handcrafted pieces made with love and local materials.
+          From ribbon bouquets to handmade keychains — every item tells a story.
+        </p>
+        <div class="hero-actions">
+          <a href="products.html" class="btn btn-primary">Shop Now →</a>
+          <a href="customization.html" class="btn btn-outline">Request Custom Order</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <div class="hero-placeholder">
+          <div class="placeholder-icon">🎨</div>
+          <span><img src="assets/raethingz_logo.jpg"></span>
+          <span style="font-size:0.75rem; opacity:0.6;">Place product image here</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FEATURES STRIP ===== -->
+  <div class="features-strip">
+    <div class="container">
+      <div class="feature-item"><span>🚚</span><span>Free Delivery on ₱1,000+</span></div>
+      <div class="feature-item"><span>🤝</span><span>100% Handmade</span></div>
+      <div class="feature-item"><span>🌿</span><span>Eco-Friendly Materials</span></div>
+      <div class="feature-item"><span>⭐</span><span>Customizable Orders</span></div>
+    </div>
+  </div>
+
+  <!-- ===== FEATURED PRODUCTS PREVIEW ===== -->
+  <section class="products-section">
+    <div class="container">
+      <div class="products-header">
+        <h2 class="section-title">Featured Products</h2>
+        <p class="section-subtitle">A glimpse of what we make — each piece uniquely handcrafted.</p>
+      </div>
+
+      <!-- Product cards rendered by JS on products.html; static preview here -->
+      <div class="products-grid" id="products-grid">
+        <!-- JS will render featured products here -->
+        <div class="product-card">
+          <div class="product-image">
+            <span class="product-badge">Bestseller</span>
+            <img src="assets/raethingz_item11.jpg" alt="${product.name}" class="product-img">
+          </div>
+          <div class="product-info">
+            <span class="product-category">Keychain</span>
+            <h3 class="product-name">Doughnut Keychain</h3>
+            <p class="product-desc"> A cute and minimalist with a doughnut look</p>
+            <div class="product-footer">
+              <div class="product-price">₱50 <span>each</span></div>
+              <button class="add-to-cart-btn" data-id="1">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-image">
+            <span class="product-badge">New</span>
+            <img src="assets/raethingz_item7.jpg" alt="${product.name}" class="product-img">
+          </div>
+          <div class="product-info">
+            <span class="product-category">Keychain</span>
+            <h3 class="product-name">Lily Keychain</h3>
+            <p class="product-desc"> A keychain that looks like a lily flower </p>
+            <div class="product-footer">
+              <div class="product-price">₱50 <span>each</span></div>
+              <button class="add-to-cart-btn" data-id="3">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-image">
+            <img src="assets/raethingz_item10.jpg" alt="${product.name}" class="product-img">
+          </div>
+          <div class="product-info">
+            <span class="product-category">Flower</span>
+            <h3 class="product-name">Roses</h3>
+            <p class="product-desc"> A mix of peach and purple roses to give elegance and beauty </p>
+            <div class="product-footer">
+              <div class="product-price">₱350 <span>each</span></div>
+              <button class="add-to-cart-btn" data-id="2">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-image">
+            <img src="assets/raethingz_item17.jpg" alt="${product.name}" class="product-img">
+          </div>
+          <div class="product-info">
+            <span class="product-category">Flower</span>
+            <h3 class="product-name">Roses</h3>
+            <p class="product-desc"> An affordable and beautiful bouquet of roses</p>
+            <div class="product-footer">
+              <div class="product-price">₱350 <span>each</span></div>
+              <button class="add-to-cart-btn" data-id="4">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div style="text-align:center; margin-top:48px;">
+        <a href="products.html" class="btn btn-dark">View All Products →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CART OVERLAY & SIDEBAR ===== -->
+  <div class="cart-overlay" id="cart-overlay"></div>
+  <aside class="cart-sidebar" id="cart-sidebar">
+    <div class="cart-sidebar-header">
+      <h3>🛒 Your Cart</h3>
+      <button class="close-cart" id="close-cart">✕</button>
+    </div>
+    <div class="cart-items-list" id="cart-items-list">
+      <div class="cart-empty">
+        <div class="empty-icon">🧺</div>
+        <p>Your cart is empty.</p>
+      </div>
+    </div>
+    <div class="cart-footer">
+      <div class="cart-total">
+        <span class="cart-total-label">Total</span>
+        <span class="cart-total-price" id="cart-total-price">₱0</span>
+      </div>
+      <button class="cart-checkout-btn" id="cart-checkout-btn">Proceed to Checkout</button>
+    </div>
+  </aside>
+
+  <!-- ===== CHECKOUT MODAL ===== -->
+  <div class="modal-overlay" id="checkout-modal">
+    <div class="modal">
+      <div class="modal-header">
+        <h3>📦 Checkout</h3>
+        <button class="close-modal" id="close-modal">✕</button>
+      </div>
+      <div class="modal-body">
+        <p style="color:var(--text-muted); font-size:0.9rem; margin-bottom:24px;">
+          Please fill in your delivery details to complete your order.
+        </p>
+        <form id="checkout-form" novalidate>
+          <div class="form-group">
+            <label for="checkout-name">Full Name *</label>
+            <input type="text" id="checkout-name" placeholder="e.g. Juan dela Cruz" />
+            <span class="form-error">This field is required.</span>
+          </div>
+          <div class="form-group">
+            <label for="checkout-address">Delivery Address *</label>
+            <textarea id="checkout-address" placeholder="House/Unit No., Street, Barangay, City, Province"></textarea>
+            <span class="form-error">This field is required.</span>
+          </div>
+          <div class="form-group">
+            <label for="checkout-contact">Contact Number *</label>
+            <input type="tel" id="checkout-contact" placeholder="e.g. 09XX-XXX-XXXX" />
+            <span class="form-error">This field is required.</span>
+          </div>
+          <button type="submit" class="form-submit-btn">Place Order 🎉</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-brand-name">Raethingz Handicrafts</div>
+          <p>Handmade with love and local Filipino materials. Supporting artisans and sustainable crafts since 2023.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="customization.html">Customization</a></li>
+            <li><a href="login.html">Login</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact Us</h4>
+          <div class="footer-contact-item">📧 Raethingz Handicrafts</div>
+          <div class="footer-contact-item">📱 0975-013-7786</div>
+          <div class="footer-contact-item">📍 Valenzuela City, Philippines</div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2023 Raethingz Handicrafts. All rights reserved.</p>
+        <span class="footer-badge">Handmade with ❤️</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+  <!-- Home page: wire up featured product cards after script.js loads -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const featuredData = {
+        1: { id:1, name:'Doughnut Keychain', price:50, icon:'🧺' },
+        2: { id:2, name:'Lily Keychain', price:50, icon:'🪡' },
+        3: { id:3, name:'Roses', price:350, icon:'🏺' },
+        4: { id:4, name:'Roses', price:350, icon:'👜' },
+      };
+      document.querySelectorAll('.add-to-cart-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const id = parseInt(btn.dataset.id);
+          const product = featuredData[id];
+          if (!product) return;
+          Cart.add(product);
+          Toast.show(`"${product.name}" added to cart 🛒`, 'success');
+          btn.textContent = 'Added!';
+          btn.classList.add('added');
+          setTimeout(() => {
+            btn.textContent = 'Add to Cart';
+            btn.classList.remove('added');
+          }, 1500);
+        });
+      });
+    });
+  </script>
+</body>
+</html>

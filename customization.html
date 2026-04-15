@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Custom Orders — Raethingz Handicrafts</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="navbar-brand">
+        <div class="navbar-logo"><img src="assets/raethingz_logo.jpg"></div>
+        <div>
+          <div class="navbar-brand-name">Raethingz</div>
+          <div class="navbar-brand-tagline">Handicrafts</div>
+        </div>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="customization.html" class="active">Customization</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li>
+          <a href="#" class="nav-cart-btn btn" id="open-cart-btn">
+            🛒 Cart <span class="cart-count" style="display:none;">0</span>
+          </a>
+        </li>
+      </ul>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <div class="mobile-nav" id="mobile-nav">
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="customization.html">Customization</a>
+      <a href="login.html">Login</a>
+      <a href="#" class="nav-cart-btn" id="open-cart-btn-mobile">
+        🛒 Cart <span class="cart-count" style="display:none;">0</span>
+      </a>
+    </div>
+  </nav>
+
+  <!-- ===== PAGE HERO ===== -->
+  <div class="page-hero">
+    <div class="container">
+      <h1 class="section-title">Custom Orders</h1>
+      <p class="section-subtitle">Tell us your vision — we'll bring it to life, by hand.</p>
+    </div>
+  </div>
+
+  <!-- ===== CUSTOMIZATION SECTION ===== -->
+  <section class="customization-section">
+    <div class="container">
+      <div class="customization-grid">
+
+        <!-- Left: Info -->
+        <div class="custom-info">
+          <h2>Made Just for You</h2>
+          <p>
+            Whether it's a personalized gift, a wedding souvenir, or a bespoke home décor piece —
+            we can handcraft it to your exact specifications. Share your idea and we'll get back
+            to you within 24–48 hours with a quote.
+          </p>
+
+          <div class="custom-features">
+            <div class="custom-feature">
+              <div class="custom-feature-icon">🎨</div>
+              <div class="custom-feature-text">
+                <h4>Choose Your Design</h4>
+                <p>Describe your vision, color palette, and any inspiration you have.</p>
+              </div>
+            </div>
+            <div class="custom-feature">
+              <div class="custom-feature-icon">🌿</div>
+              <div class="custom-feature-text">
+                <h4>Pick Your Materials</h4>
+                <p>We work with various local materials.</p>
+              </div>
+            </div>
+            <div class="custom-feature">
+              <div class="custom-feature-icon">📦</div>
+              <div class="custom-feature-text">
+                <h4>We Craft & Deliver</h4>
+                <p>Allow 7–14 days for crafting, then we ship it straight to your door.</p>
+              </div>
+            </div>
+            <div class="custom-feature">
+              <div class="custom-feature-icon">💬</div>
+              <div class="custom-feature-text">
+                <h4>Stay Updated</h4>
+                <p>We'll send you progress photos so you know exactly how it's going.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Form -->
+        <div class="custom-form-card">
+          <h3>Submit Your Request</h3>
+
+          <form id="customization-form" novalidate>
+
+            <div class="form-group">
+              <label for="custom-name">Your Name *</label>
+              <input type="text" id="custom-name" placeholder="e.g. Maria Santos" />
+              <span class="form-error">This field is required.</span>
+            </div>
+
+            <div class="form-group">
+              <label for="custom-description">Design Description *</label>
+              <textarea
+                id="custom-description"
+                rows="4"
+                placeholder="Describe what you'd like — size, style, purpose, any specific details..."
+              ></textarea>
+              <span class="form-error">Please describe your design idea.</span>
+            </div>
+
+            <div class="form-group">
+              <label for="custom-colors">Preferred Colors / Color Palette *</label>
+              <input type="text" id="custom-colors" placeholder="e.g. Earth tones, pastel pink, navy blue" />
+              <span class="form-error">Please specify your color preference.</span>
+            </div>
+
+            <div class="form-group">
+              <label for="custom-materials">Preferred Materials (optional)</label>
+              <select id="custom-materials">
+                <option value="">— Select material —</option>
+                <option value="bamboo">Bamboo</option>
+                <option value="abaca">Abaca / Pandan</option>
+                <option value="rattan">Rattan / Wicker</option>
+                <option value="cotton">Cotton / Macramé Cord</option>
+                <option value="clay">Clay / Ceramic</option>
+                <option value="wood">Wood</option>
+                <option value="mixed">Mixed / Open to Suggestions</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label>Reference Image (optional)</label>
+              <div class="file-upload-area">
+                <input type="file" id="custom-file" accept="image/*,.pdf" />
+                <div class="file-upload-icon">📎</div>
+                <div class="file-upload-text">
+                  <span id="file-label-text">
+                    <strong>Click to browse</strong> or drag file here
+                  </span><br/>
+                  <small style="color:var(--text-muted);">PNG, JPG, PDF — max 5MB</small>
+                </div>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="custom-contact">Your Contact Number (optional)</label>
+              <input type="tel" id="custom-contact" placeholder="e.g. 09XX-XXX-XXXX" />
+            </div>
+
+            <button type="submit" class="form-submit-btn">Submit Request ✨</button>
+
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CART OVERLAY & SIDEBAR ===== -->
+  <div class="cart-overlay" id="cart-overlay"></div>
+  <aside class="cart-sidebar" id="cart-sidebar">
+    <div class="cart-sidebar-header">
+      <h3>🛒 Your Cart</h3>
+      <button class="close-cart" id="close-cart">✕</button>
+    </div>
+    <div class="cart-items-list" id="cart-items-list"></div>
+    <div class="cart-footer">
+      <div class="cart-total">
+        <span class="cart-total-label">Total</span>
+        <span class="cart-total-price" id="cart-total-price">₱0</span>
+      </div>
+      <button class="cart-checkout-btn" id="cart-checkout-btn">Proceed to Checkout</button>
+    </div>
+  </aside>
+
+  <!-- ===== CHECKOUT MODAL ===== -->
+  <div class="modal-overlay" id="checkout-modal">
+    <div class="modal">
+      <div class="modal-header">
+        <h3>📦 Checkout</h3>
+        <button class="close-modal" id="close-modal">✕</button>
+      </div>
+      <div class="modal-body">
+        <p style="color:var(--text-muted); font-size:0.9rem; margin-bottom:24px;">
+          Please fill in your delivery details to complete your order.
+        </p>
+        <form id="checkout-form" novalidate>
+          <div class="form-group">
+            <label for="checkout-name">Full Name *</label>
+            <input type="text" id="checkout-name" placeholder="e.g. Juan dela Cruz" />
+            <span class="form-error">This field is required.</span>
+          </div>
+          <div class="form-group">
+            <label for="checkout-address">Delivery Address *</label>
+            <textarea id="checkout-address" placeholder="House/Unit No., Street, Barangay, City, Province"></textarea>
+            <span class="form-error">This field is required.</span>
+          </div>
+          <div class="form-group">
+            <label for="checkout-contact">Contact Number *</label>
+            <input type="tel" id="checkout-contact" placeholder="e.g. 09XX-XXX-XXXX" />
+            <span class="form-error">This field is required.</span>
+          </div>
+          <button type="submit" class="form-submit-btn">Place Order 🎉</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-brand-name">Raethingz Handicrafts</div>
+          <p>Handmade with love and local Filipino materials. Supporting artisans and sustainable crafts since 2023.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="customization.html">Customization</a></li>
+            <li><a href="login.html">Login</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact Us</h4>
+          <div class="footer-contact-item">📧 Raethingz Handicrafts</div>
+          <div class="footer-contact-item">📱 0975-013-7786</div>
+          <div class="footer-contact-item">📍 Valenzuela City, Philippines</div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2023 Raethingz Handicrafts. All rights reserved.</p>
+        <span class="footer-badge">Handmade with ❤️</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
